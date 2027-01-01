@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H.A.P.P.Y (Microsoft Store) - Confidentialité</title>
+<style>
+:root{color-scheme:light dark;--fond:#f7f8fa;--texte:#1b2430;--doux:#586474;--lien:#0b63a5;--bord:#d5dbe3}
+@media (prefers-color-scheme:dark){:root{--fond:#0f151d;--texte:#e6ebf1;--doux:#9aa7b6;--lien:#6cb8f0;--bord:#2a3543}}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 12px}h2{font-size:1.2rem;margin:36px 0 8px}
+a{color:var(--lien)}li{margin:6px 0}
+.large{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--bord);padding:8px 10px;text-align:left;vertical-align:top}
+.doux{color:var(--doux);font-size:.95rem}footer{border-top:1px solid var(--bord);margin-top:40px;padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+<h1>Politique de confidentialité de H.A.P.P.Y</h1>
+<p class="doux">Version du Microsoft Store. Dernière mise à jour : 1er janvier 2027.<br>Responsable : Florian Muet. Contact : <a href="mailto:florianmuet0@gmail.com">florianmuet0@gmail.com</a></p>
+<p><strong>H.A.P.P.Y garde tes données sur ton PC. Son créateur ne reçoit ni tes conversations, ni tes fichiers, ni tes clés.</strong> Pour te répondre, l'application envoie toutefois certaines données à des services en ligne. Cette page dit lesquelles, quand, et comment l'éviter.</p>
+<h2>Ce qui reste sur ton PC</h2>
+<p>Tes données sont dans le dossier <code>.happy</code> de ton compte Windows. Tes créations (fiches, images, plans) sont dans <code>Documents\HAPPY</code>.</p>
+<ul>
+<li><strong>Conversations :</strong> gardées 180 jours par défaut. Tu peux changer cette durée, arrêter l'enregistrement ou tout effacer dans la page Mémoire.</li>
+<li><strong>Souvenirs, rappels, tâches, réglages :</strong> gardés jusqu'à ce que tu les effaces.</li>
+<li><strong>Clés et mots de passe des services que tu connectes :</strong> chiffrés avec ton compte Windows.</li>
+<li><strong>Empreinte de ta voix, si tu l'enregistres :</strong> calculée et gardée sur ton PC, chiffrée avec ton compte Windows. Elle sert à reconnaître qui parle. Dis « oublie ma voix » pour l'effacer.</li>
+<li><strong>Journal technique :</strong> quelques fichiers de taille limitée, pour comprendre les pannes.</li>
+</ul>
+<p>H.A.P.P.Y regarde aussi le nom et le type du programme ouvert devant toi, pour se taire en réunion ou en jeu et faire ton bilan de journée. Il ne garde pas le titre des fenêtres. Si tu utilises le moniteur du réseau, il garde la liste des appareils de ton Wi-Fi. Ces informations restent sur ton PC, sauf si tu poses une question à l'IA à leur sujet.</p>
+<p>La reconnaissance du visage n'est pas proposée dans cette version.</p>
+<h2>Ce qui part vers des services en ligne</h2>
+<div class="large"><table>
+<tr><th>Quand</th><th>Ce qui est envoyé</th><th>À qui</th></tr>
+<tr><td>Tu poses une question ou donnes une tâche</td><td>Ta demande, le contexte utile (fil de la conversation, souvenirs, extraits de fichiers ou de pages)</td><td>Le service d'IA que tu as connecté : Groq, Google Gemini, Mistral, OpenRouter, Kilo ou un autre de la page IA</td></tr>
+<tr><td>Tu demandes d'analyser une image ou l'écran</td><td>L'image ou la capture</td><td>Le service d'IA connecté</td></tr>
+<tr><td>Tu parles, et tu as accepté la transcription en ligne</td><td>Le son de ta voix</td><td>Google ou Groq</td></tr>
+<tr><td>Tu cherches une information</td><td>Les mots cherchés</td><td>Moteurs de recherche et sites consultés (DuckDuckGo, Bing, Wikipédia, Tavily, Brave…)</td></tr>
+<tr><td>Tu demandes la météo, une carte ou un lieu proche</td><td>La ville ou la position</td><td>Open-Meteo, wttr.in, OpenStreetMap, Esri</td></tr>
+<tr><td>Tu crées une image ou cherches un modèle 3D</td><td>Ta description ou ta recherche</td><td>Pollinations, Sketchfab</td></tr>
+<tr><td>Tu connectes un compte (e-mail, agenda, musique, messagerie, école…)</td><td>Ce qu'il faut pour faire ce que tu demandes</td><td>Le service de ce compte</td></tr>
+<tr><td>H.A.P.P.Y télécharge une voix ou un modèle</td><td>Une demande de téléchargement</td><td>Hugging Face, Google, GitHub</td></tr>
+</table></div>
+<p>Comme tout site web, ces services voient aussi ton adresse IP. Leurs propres règles s'appliquent à ce qu'ils reçoivent. Certains services gratuits peuvent enregistrer tes demandes : évite d'y mettre des informations sensibles. Certains de ces services sont situés hors de l'Union européenne.</p>
+<h2>Micro</h2>
+<p>Le micro sert quand tu parles à H.A.P.P.Y, et pendant l'écoute du mot « Happy » si tu l'actives. H.A.P.P.Y transcrit ta voix sur ton PC. <strong>Le son ne part chez Google ou Groq que si tu l'acceptes dans Réglages › Audio. Il part alors aussi pendant l'attente du mot « Happy ». Tu peux retirer cet accord au même endroit.</strong> Le bouton Micro coupe toute écoute.</p>
+<h2>Webcam</h2>
+<p>La webcam ne s'allume que pour les fonctions que tu actives, comme les gestes ou les hologrammes. Le voyant « Caméra active » s'affiche dans H.A.P.P.Y pendant ce temps. Les gestes sont reconnus sur ton PC.</p>
+<h2>Position</h2>
+<p>Pour chercher un lieu près de toi, H.A.P.P.Y utilise la localisation de Windows si tu l'autorises. Sinon, il estime ta ville d'après ton adresse IP avec le service ipwho.is.</p>
+<h2>Signalement d'erreurs</h2>
+<p>Rien n'est envoyé au créateur sans ton accord. Si tu acceptes, H.A.P.P.Y envoie sa version, ton système et l'endroit du code en cause. Le rapport est chiffré et effacé de la boîte de réception après 30 jours. Cette boîte est hébergée par Cloudflare, qui voit ton adresse IP pendant l'envoi et peut traiter ces données aux États-Unis. Le créateur garde le rapport 6 mois au plus. Tu peux changer d'avis dans Réglages › Système › Aider à améliorer HAPPY.</p>
+<p>« Signaler un problème » envoie seulement le message que tu écris et les dernières erreurs. Tu les vois avant l'envoi.</p>
+<h2>Publicité et vente</h2>
+<p>H.A.P.P.Y n'affiche pas de publicité et ne vend aucune donnée.</p>
+<h2>Tes choix et tes droits</h2>
+<ul>
+<li>Efface tes conversations et tes souvenirs dans la page Mémoire.</li>
+<li>Déconnecte un service avec le bouton « Déconnecter » de la page IA ou des réglages.</li>
+<li>Retire l'accès au micro, à la webcam ou à la position dans Paramètres de Windows › Confidentialité et sécurité.</li>
+<li><strong>Désinstaller l'application n'efface pas tes données.</strong> Supprime aussi le dossier <code>.happy</code> de ton compte Windows et, si tu veux, <code>Documents\HAPPY</code>.</li>
+</ul>
+<p>Tu peux demander l'accès, la correction ou l'effacement de ce que le créateur aurait reçu, à l'adresse ci-dessus. Pour les données reçues par un service en ligne, adresse-toi à ce service. Tu peux aussi saisir la <a href="https://www.cnil.fr">CNIL</a>.</p>
+<h2>Enfants</h2>
+<p>H.A.P.P.Y n'est pas destiné aux enfants de moins de 15 ans. Les services d'IA connectés fixent leur propre âge minimum.</p>
+<h2>Changements</h2>
+<p>Cette page est mise à jour quand H.A.P.P.Y envoie ou garde de nouvelles données. La date du haut change alors.</p>
+</main>
+</body>
+</html>
